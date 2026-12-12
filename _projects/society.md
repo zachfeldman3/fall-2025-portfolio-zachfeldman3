@@ -76,7 +76,8 @@ I’d ask an independent test team to introduce a bad sensor reading without tel
 
 The question I’ll take into my own design reviews is the one I’d ask about that trim switch. Once the person using my design has done exactly what I expected them to do, what does my design do next?
 
-Sources
+## Sources
+
 [1] National Transportation Safety Board (2019). Assumptions Used in the Safety Assessment Process and the Effects of Multiple Alerts and Indications on Pilot Performance. ASR-19-01, September 19.
 
 [2] U.S. Department of Transportation, Office of Inspector General (2020). Timeline of Activities Leading to the Certification of the Boeing 737 MAX 8 Aircraft and Actions Taken After the October 2018 Lion Air Accident. AV2020037, June 29.
