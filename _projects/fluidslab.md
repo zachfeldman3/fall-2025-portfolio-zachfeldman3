@@ -19,18 +19,11 @@ As part of a four-person engineering team, I helped design, manufacture, and exp
 
 Design Constraints:
 
-Maximum blade length	6.00 in
-
-Maximum axial depth	2.00 in
-
-Maximum operating speed	2,000 RPM
-
-Maximum shaft torque	3.5 N·cm
-
-Hub radius	1.00 in
-
-Manufacturing material	Accura 25 Resin
-
+- Maximum blade length	6.00 in
+- Maximum axial depth	2.00 in
+- Maximum operating speed	2,000 RPM
+- Maximum shaft torque	3.5 N·cm
+- Hub radius	1.00 in
 
 
 Aerodynamic Design & CAD Development
@@ -61,14 +54,24 @@ Final axial depth	1.871 in
 Wind Tunnel Testing & Experimental Validation
 I assisted with the hands-on experimental testing and data acquisition in Cornell's Upson Hall wind tunnel. We evaluated turbine performance at wind speeds of 4, 5, and 6 m/s, using a Pitot-static tube to measure wind velocity, an optical tachometer to measure rotational speed, and a magnetic particle brake to apply controlled resistance. I helped take measurements and record experimental data as we incrementally increased the brake current until the rotor stalled. We analyzed 48 valid steady-state operating points to characterize shaft power, torque, power coefficient, and tip-speed ratio.
 
-Insert Figure 2 — Assembled turbine undergoing wind tunnel testing.
-Performance Metric	4 m/s Test	5 m/s Test
-Peak power output	0.36 W	1.12 W
-RPM at peak power	1,151	1,286
-Torque at peak power	0.30 N·cm	0.83 N·cm
-Power coefficient	9.4%	13.6%
-Tip-speed ratio at peak power	5.37	4.66
-Valid data points	19	29
+<div style="display:flex; gap:40px; justify-content:center; align-items:flex-start; margin:40px 0; flex-wrap:wrap;">
+
+  <!-- Image 1 -->
+  <div style="text-align:center; max-width:45%;">
+    <img src="{{ '/assets/images/turbineintesting.png' | relative_url }}"
+         style="max-width:100%; max-height:400px; height:auto; border-radius:12px; display:block; margin:0 auto;" />
+    <p style="margin-top:10px; font-style:italic; color:#555;">
+      Assembled turbine undergoing wind tunnel testing.
+    </p>
+  </div>
+  </div>
+
+- Performance Metric	4 m/s Test	5 m/s Test
+- Peak power output	0.36 W	1.12 W
+- RPM at peak power	1,151	1,286
+- Torque at peak power	0.30 N·cm	0.83 N·cm
+- Power coefficient	9.4%	13.6%
+- Tip-speed ratio at peak power	5.37	4.66
 
 
 Insert Figure 3 — Experimental shaft power versus rotational speed.
