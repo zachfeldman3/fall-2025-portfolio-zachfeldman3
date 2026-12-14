@@ -46,7 +46,17 @@ Tip twist angle	3.2°
 Final axial depth	1.871 in
 
 
-Figure 1 — Blade CAD model and optimized geometry:
+<div style="display:flex; gap:40px; justify-content:center; align-items:flex-start; margin:40px 0; flex-wrap:wrap;">
+
+  <!-- Image 1 -->
+  <div style="text-align:center; max-width:45%;">
+    <img src="{{ '/assets/images/windturbine.png' | relative_url }}"
+         style="max-width:100%; max-height:400px; height:auto; border-radius:12px; display:block; margin:0 auto;" />
+    <p style="margin-top:10px; font-style:italic; color:#555;">
+      Turbine Blade Design
+    </p>
+  </div>
+  </div>
 
 Wind Tunnel Testing & Experimental Validation
 I assisted with the hands-on experimental testing and data acquisition in Cornell's Upson Hall wind tunnel. We evaluated turbine performance at wind speeds of 4, 5, and 6 m/s, using a Pitot-static tube to measure wind velocity, an optical tachometer to measure rotational speed, and a magnetic particle brake to apply controlled resistance. I helped take measurements and record experimental data as we incrementally increased the brake current until the rotor stalled. We analyzed 48 valid steady-state operating points to characterize shaft power, torque, power coefficient, and tip-speed ratio.
