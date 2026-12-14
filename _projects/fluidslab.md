@@ -13,11 +13,11 @@ My Role: Mechanical Design, CAD, Experimental Testing & Data Acquisition
 
 Tools: Fusion 360, MATLAB, SLA 3D Printing, Wind Tunnel Testing
 
-Project Overview:
+## Project Overview:
 
 As part of a four-person engineering team, I helped design, manufacture, and experimentally validate a three-bladed horizontal-axis wind turbine. Our objective was to maximize mechanical power extraction at a wind speed of 4.78 m/s, determined from a prescribed Weibull wind distribution. The design required balancing aerodynamic efficiency, structural integrity, manufacturing feasibility, and mechanical limitations imposed by the testing equipment.
 
-Design Constraints:
+## Design Constraints:
 
 - Maximum blade length	6.00 in
 - Maximum axial depth	2.00 in
@@ -26,10 +26,11 @@ Design Constraints:
 - Hub radius	1.00 in
 
 
-Aerodynamic Design & CAD Development
+## Aerodynamic Design & CAD Development: 
+
 Our team developed a MATLAB-based blade-element model to evaluate 50 candidate rotational speeds between 200 and 2,500 RPM. We selected the NACA 4412 airfoil for its favorable lift-to-drag characteristics and thickness, which provided additional material for structural strength. Using Betz/Schmitz optimization, we calculated the optimal chord length and twist angle at 21 radial locations to maintain a consistent 7° angle of attack. I contributed directly to the development of the parametric blade geometry in Fusion 360, translating the aerodynamic calculations into a continuous lofted surface with an integrated hub attachment. We verified dimensional constraints and twist orientation before manufacturing the blades using stereolithography (SLA) 3D printing.
 
-Design Parameters: 
+## Design Parameters: 
 
 - Optimized rotational speed	951 RPM
 - Predicted power output	3.57 W
@@ -54,6 +55,7 @@ Design Parameters:
   </div>
 
 ## Wind Tunnel Testing & Experimental Validation:
+
 I assisted with the hands-on experimental testing and data acquisition in Cornell's Upson Hall wind tunnel. We evaluated turbine performance at wind speeds of 4, 5, and 6 m/s, using a Pitot-static tube to measure wind velocity, an optical tachometer to measure rotational speed, and a magnetic particle brake to apply controlled resistance. I helped take measurements and record experimental data as we incrementally increased the brake current until the rotor stalled. We analyzed 48 valid steady-state operating points to characterize shaft power, torque, power coefficient, and tip-speed ratio.
 
 <div style="display:flex; gap:40px; justify-content:center; align-items:flex-start; margin:40px 0; flex-wrap:wrap;">
