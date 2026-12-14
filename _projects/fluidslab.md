@@ -46,7 +46,8 @@ Tip twist angle	3.2°
 Final axial depth	1.871 in
 
 
-Insert Figure 1 — Blade CAD model and optimized geometry.
+Figure 1 — Blade CAD model and optimized geometry:
+
 Wind Tunnel Testing & Experimental Validation
 I assisted with the hands-on experimental testing and data acquisition in Cornell's Upson Hall wind tunnel. We evaluated turbine performance at wind speeds of 4, 5, and 6 m/s, using a Pitot-static tube to measure wind velocity, an optical tachometer to measure rotational speed, and a magnetic particle brake to apply controlled resistance. I helped take measurements and record experimental data as we incrementally increased the brake current until the rotor stalled. We analyzed 48 valid steady-state operating points to characterize shaft power, torque, power coefficient, and tip-speed ratio.
 
