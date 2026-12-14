@@ -10,16 +10,27 @@ category: class
 Cornell University | MAE 4272 – Fluids and Heat Transfer Laboratory | Fall 2026
 
 My Role: Mechanical Design, CAD, Experimental Testing & Data Acquisition
+
 Tools: Fusion 360, MATLAB, SLA 3D Printing, Wind Tunnel Testing
-Project Overview>: 
+
+Project Overview:
+
 As part of a four-person engineering team, I helped design, manufacture, and experimentally validate a three-bladed horizontal-axis wind turbine. Our objective was to maximize mechanical power extraction at a wind speed of 4.78 m/s, determined from a prescribed Weibull wind distribution. The design required balancing aerodynamic efficiency, structural integrity, manufacturing feasibility, and mechanical limitations imposed by the testing equipment.
-Design Constraint	Requirement
+
+Design Constraints:
+
 Maximum blade length	6.00 in
+
 Maximum axial depth	2.00 in
+
 Maximum operating speed	2,000 RPM
+
 Maximum shaft torque	3.5 N·cm
+
 Hub radius	1.00 in
+
 Manufacturing material	Accura 25 Resin
+
 
 
 Aerodynamic Design & CAD Development
